@@ -1,0 +1,1348 @@
+* {
+  font-family: Arial, Helvetica, sans-serif;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-decoration: none;
+  scroll-behavior: smooth;
+  scroll-padding: 4rem;
+  box-sizing: border-box;
+}
+section {
+  padding: 50px 10%;
+}
+body {
+  background-color: white;
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  top: 0;
+  right: 0;
+  z-index: 1000;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 100px;
+  background-color: #008000;
+}
+.logo-img {
+  display: flex;
+  align-items: center;
+
+  gap: 5px;
+}
+.logo-img img {
+  width: 30px;
+  height: 30px;
+}
+.logo {
+  font-size: 1.2rem;
+  font-weight: 600;
+  text-align: center;
+  color: white;
+}
+.logo span {
+  color: rgb(111, 209, 241);
+  font-style: italic;
+}
+.navbar {
+  display: flex;
+}
+.navbar a {
+  font-size: 1rem;
+  padding: 10px 20px;
+  color: white;
+  font-weight: 800;
+}
+.navbar span {
+  background-color: black;
+  padding: 10px 10px 10px 10px;
+  border-radius: 50%;
+}
+.navbar a:hover {
+  color: #6ba741;
+  text-decoration: underline;
+  transition: 0.2s;
+}
+@media (max-width: 768px) {
+  .logo-img img {
+    margin-right: 20px;
+  }
+  .logo-img span {
+    padding-left: 5px;
+  }
+  .logo-img {
+    margin-right: 150px;
+    margin-left: -60px;
+  }
+  .logo-img a {
+    display: flex;
+    font-size: 20px;
+    margin-left: -20px;
+  }
+  .navbar a {
+    font-size: 15px;
+  }
+  .navbar span {
+    margin-left: -20px;
+  }
+}
+@media (max-width: 412px) {
+  .logo-img {
+    margin-left: -80px;
+  }
+  .logo-img a {
+    font-size: 15px;
+  }
+  .navbar a {
+    font-size: 10px;
+    padding: 10px;
+  }
+  .navbar {
+    margin-right: 100%;
+    margin-left: -130px;
+  }
+  .navbar span {
+    margin-left: -5px;
+  }
+}
+@media (max-width: 390px) {
+  .navbar span {
+    margin-left: -15px;
+  }
+  .navbar {
+    margin-left: -150px;
+  }
+}
+/* HOME */
+
+.home {
+  width: 100%;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+}
+.home-img img {
+  width: 100%;
+  box-shadow: 0 20px 50px rgb(8, 73, 30);
+}
+
+.home-text h3 {
+  font-size: 2rem;
+  color: green;
+}
+.home-text h2 {
+  font-style: italic;
+  margin: 2rem 0 1rem;
+  font-size: 5rem;
+}
+.home-text p {
+  padding: 0.8rem 0 1.8rem;
+}
+.home-text span {
+  color: red;
+}
+.btn {
+  color: black;
+  background-color: lightgreen;
+  padding: 10px 20px;
+  display: inline-block;
+  border-radius: 0.5rem;
+}
+.btn:hover {
+  color: red;
+}
+/* LAPTOP QUERIES */
+@media (max-width: 1440px) {
+  .home-text h2 {
+    font-size: 60px;
+  }
+}
+@media (max-width: 768px) {
+  .home-text h3 {
+    font-size: 20px;
+  }
+  .home-text h2 {
+    font-size: 50px;
+  }
+  .home-text p {
+    font-size: 15px;
+  }
+  .home {
+    gap: 2rem;
+    margin-top: -150px;
+    margin-bottom: -170px;
+  }
+  .home-img img {
+    height: 300px;
+    width: 300px;
+  }
+}
+@media (max-width: 412px) {
+  .home {
+    margin-left: -30px;
+    margin-top: -60%;
+  }
+  .home-text a {
+    font-size: 10px;
+  }
+  .home-text h2 {
+    font-size: 25px;
+    margin-top: 10px;
+    margin-bottom: 2px;
+  }
+  .home-text h3 {
+    margin-top: 20px;
+    font-size: 10px;
+  }
+  .home-text p {
+    width: 120px;
+    font-size: 10px;
+    margin-top: 0;
+    padding-bottom: 10px;
+  }
+  .home-img img {
+    width: 150%;
+    height: 200px;
+    margin-left: -10px;
+  }
+}
+
+/* ABOUT */
+.about {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.about-image img {
+  width: 80%;
+  border-radius: 0.5rem;
+  box-shadow: 0 20px 50px rgb(8, 73, 30);
+}
+
+.about-text {
+  font-size: large;
+}
+.about-text span {
+  font-weight: 400;
+  color: green;
+}
+
+.about-text h2 {
+  font-style: italic;
+  font-size: 4rem;
+}
+.about-text p {
+  margin: 0.8rem 0 1.8rem;
+}
+.heading {
+  text-align: center;
+  margin-top: 4rem;
+}
+.heading span {
+  font-style: oblique;
+  color: green;
+  font-size: 1.2rem;
+}
+.heading h1 {
+  font-weight: 500;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+}
+@media (max-width: 768px) {
+  .about-image img {
+    height: 300px;
+    width: 300px;
+  }
+  .about {
+    gap: 2rem;
+  }
+  .about-text h2 {
+    font-size: 50px;
+  }
+  .about-text span {
+    font-weight: 600;
+  }
+  .about-text p {
+    font-size: 15px;
+  }
+}
+@media (max-width: 412px) {
+  .about-image img {
+    width: 200px;
+    height: 200px;
+    margin-left: -20px;
+  }
+  .about-text h2 {
+    font-size: 20px;
+  }
+  .about-text span {
+    font-size: 15px;
+  }
+  .about-text p {
+    width: 150px;
+    font-size: 10px;
+    margin-bottom: 10px;
+  }
+  .about-text a {
+    font-size: 10px;
+  }
+}
+
+/* MENU CONTAINER ITO YUNG UNANG CHOICES NA MENU */
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  gap: 1.5rem;
+  align-items: center;
+}
+.box {
+  position: relative;
+  margin-top: 4rem;
+  width: 300px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1rem;
+  box-shadow: 0 2px 10px;
+  margin-left: 20%;
+  background-color: white;
+  cursor: pointer;
+}
+
+.box:hover {
+  box-shadow: 0 20px 50px rgb(8, 73, 30);
+}
+.box-image {
+  width: 100%;
+  height: 100%;
+}
+.buy-m button {
+  background-color: rgb(163, 241, 163);
+  border: none;
+  border-radius: 0.5rem;
+}
+.buy-m button:hover {
+  color: red;
+}
+.buy-m {
+  display: flex;
+  justify-content: flex-end;
+  margin-left: 10px;
+  margin-bottom: 20px;
+  padding: 10px 10px 10px 10px;
+}
+.buy-m i {
+  margin-top: 10px;
+  font-size: 1rem;
+  color: black;
+  margin-left: 10px;
+}
+
+.box-image img {
+  width: 100%;
+  height: 60%;
+  border-radius: 0.5rem;
+  object-fit: cover;
+  object-position: center;
+}
+.box i:hover {
+  color: red;
+}
+.box span {
+  padding-bottom: 10px;
+  font-style: italic;
+}
+.box h2 {
+  font-weight: 1.5rem;
+  padding-top: 5px;
+  font-style: italic;
+}
+.box h3 {
+  font-weight: 400;
+  padding: 10px;
+  color: black;
+}
+.box span {
+  color: red;
+}
+@media (max-width: 1440px) {
+  .menu {
+    margin-left: -70px;
+  }
+  .menu .heading {
+    margin-left: 60px;
+  }
+}
+
+/* HANGGANG DITO */
+
+/* ITO NAMAN YUNG SA SERVICE YUNG NASA DULO NG WEBSITE */
+
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, auto));
+  gap: 1.5rem;
+  align-items: center;
+}
+.s-box {
+  position: relative;
+  margin-top: 2rem;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1rem;
+  box-shadow: 0 5px 10px rgb(8, 73, 30);
+  padding: 20px;
+  width: 60%;
+  margin-left: 20%;
+  object-fit: contain;
+}
+
+.s-box-image {
+  width: 200px;
+  height: 200px;
+}
+.s-box-image img {
+  width: 60%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 50px;
+  padding-left: 20px;
+  margin-left: 2rem;
+  background: transparent;
+}
+.s-box {
+  padding-top: 1rem;
+}
+.s-box p {
+  font-style: italic;
+  font-weight: 500;
+  padding: 20px;
+  text-align: center;
+}
+@media (max-width: 1440px) {
+  .s-box {
+    height: 80%;
+    width: 90%;
+    margin-left: 0px;
+  }
+  .s-box p {
+    font-size: 13px;
+  }
+}
+@media (max-width: 768px) {
+  .s-box {
+    margin-left: 40px;
+  }
+}
+@media (max-width: 412px) {
+  .services-container {
+    margin-left: -30px;
+  }
+}
+
+/* ITO YUNG CONTACT SA DULO */
+.contact {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.contact-text i {
+  position: absolute;
+  margin-left: -40px;
+  margin-top: 0.7rem;
+  font-size: 2rem;
+}
+.contact span {
+  font-style: italic;
+  font-weight: 400;
+  color: green;
+}
+.contact h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 25px;
+}
+.talk {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, auto));
+  gap: 1.5rem;
+}
+.talk-box {
+  margin-bottom: 2rem;
+  align-items: center;
+  margin-left: 30%;
+}
+.talk-box h2 {
+  padding-bottom: 20px;
+  font-size: 30px;
+}
+.quick-links a {
+  color: black;
+}
+.quick-links a:hover {
+  color: green;
+}
+.quick-links li {
+  padding-bottom: 20px;
+  padding-left: 30px;
+  font-weight: 600;
+  font-size: 20px;
+}
+.Link {
+  display: flex;
+}
+.Link i {
+  margin-right: 2rem;
+  font-size: 20px;
+  color: black;
+}
+.Link i:hover {
+  color: green;
+}
+.Menu-Links {
+  margin-left: -2px;
+}
+.Menu-Links li {
+  font-size: 20px;
+  padding-top: 10px;
+  font-weight: 600;
+  padding-left: 20px;
+}
+.Menu-Links a {
+  color: black;
+}
+
+.Menu-Links a:hover {
+  color: green;
+}
+
+.talk-box-address h2 {
+  padding-bottom: 1rem;
+  font-size: 2rem;
+}
+.talk-box-address i {
+  font-size: 20px;
+  padding-top: 10px;
+}
+.talk-box-address i:hover {
+  color: green;
+}
+.talk-box-address {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20%;
+}
+.talk-box-address i {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+}
+.talk-box-address span {
+  margin-left: 1rem;
+}
+.talk-box-address span {
+  font-weight: 600;
+}
+@media (max-width: 1440px) {
+  .contact-text {
+    font-size: 15px;
+  }
+  .talk-box h2 {
+    font-size: 25px;
+  }
+
+  .Menu-Links li {
+    margin-left: -16px;
+  }
+
+  .quick-links li {
+    margin-left: -26px;
+  }
+  .talk-box-address h2 {
+    font-size: 30px;
+  }
+}
+@media (max-width: 768px) {
+  .contact-text {
+    font-size: 10px;
+  }
+  .talk {
+    display: flex;
+    justify-content: space-around;
+    margin-left: -100px;
+  }
+  .talk-box {
+    margin-left: 30px;
+  }
+  .talk-box-address {
+    margin-left: 30px;
+  }
+  .talk h2 {
+    font-size: 20px;
+  }
+  .talk-box a {
+    font-size: 19px;
+    color: #008000;
+  }
+  .talk-box i {
+    color: #008000;
+    margin-left: -10px;
+  }
+  .talk-box-address i {
+    color: #008000;
+  }
+}
+@media (max-width: 412px) {
+  .contact {
+    margin-left: 30px;
+  }
+  .talk {
+    display: flex;
+    flex-direction: column;
+    margin-left: 70px;
+  }
+  .Menu-Links {
+    text-align: center;
+    margin-left: -100px;
+  }
+  .quick-links {
+    text-align: center;
+    margin-left: -100px;
+  }
+  .talk-box-address i {
+    margin-left: -40px;
+  }
+}
+
+/* HANGGANG DITO YON */
+
+/* ITO NAMAN YUNG PANAGALAWANG  MGA CHOICES ITO YUNG PIZZA */
+
+.r-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  gap: 1.5rem;
+  margin-top: 4rem;
+}
+.m-box {
+  position: relative;
+  width: 300px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 2rem;
+  border-radius: 1rem;
+  background-color: white;
+  box-shadow: 0 2px 10px;
+  cursor: pointer;
+}
+
+.m-box:hover {
+  box-shadow: 0 20px 50px rgb(8, 73, 30);
+}
+.m-box-img {
+  width: 100%;
+  height: 80%;
+}
+.m-box-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0.5rem;
+  object-position: center;
+}
+.m-box p {
+  font-weight: 400;
+  padding: 1rem 0.8rem 1rem 0.8rem;
+}
+.m-box h2 {
+  padding: 10px 0 10px 10px;
+}
+.m-box span {
+  font-style: italic;
+  margin-right: 20px;
+  color: red;
+}
+.m-box a {
+  font-weight: 400;
+}
+.buy-station button {
+  background-color: rgb(163, 241, 163);
+  border: none;
+  border-radius: 0.5rem;
+}
+.buy-station button:hover {
+  color: red;
+}
+.buy-station {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 10px;
+  padding: 10px 10px 10px 10px;
+  cursor: pointer;
+}
+.box button {
+  text-align: center;
+  cursor: pointer;
+}
+.buy-station i {
+  color: black;
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+.buy-station i:hover {
+  color: red;
+}
+@media (max-width: 1440px) {
+  .r-menu {
+    margin-left: 60px;
+  }
+  .recent-menu {
+    margin-left: 0px;
+  }
+  @media (max-width: 768px) {
+    .m-box {
+      margin-left: 105px;
+    }
+  }
+}
+@media (max-width: 412px) {
+  .m-box {
+    margin-left: -35px;
+  }
+}
+
+/* COPY RIGHT */
+.copyright {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: green;
+}
+.copyright span {
+  font-weight: 700;
+}
+@media (max-width: 412px) {
+  .copyright {
+    font-size: 10px;
+  }
+}
+
+/* DESSERT MENU */
+.d-menu {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  gap: 1.5rem;
+  margin-top: 4rem;
+  margin-left: -80px;
+}
+.d-box {
+  position: relative;
+  height: auto;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 1rem;
+  box-shadow: 0 2px 10px;
+
+  background-color: white;
+}
+.d-box:hover {
+  box-shadow: 0 20px 50px rgb(8, 73, 30);
+}
+.d-image {
+  width: 100%;
+  height: 100%;
+}
+.d-image img {
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.5rem;
+}
+
+.d-box h2 {
+  margin-top: -40px;
+}
+.d-box p {
+  padding: 0.8rem 10px 0.8rem 10px;
+}
+.d-box i:hover {
+  color: red;
+}
+.d-box span {
+  padding: 5px 0 5px 0;
+  font-style: italic;
+  font-weight: 400;
+  color: red;
+}
+.d-box button {
+  padding: 10px 10px 10px 10px;
+  margin-left: 15px;
+  background-color: rgb(163, 241, 163);
+  border: none;
+  border-radius: 0.5rem;
+  margin-bottom: 20px;
+}
+.d-box button:hover {
+  color: red;
+}
+.halo i {
+  color: black;
+}
+@media (max-width: 1440px) {
+  .dessert .heading {
+    margin-left: -30px;
+  }
+  .d-menu {
+    margin-left: 70px;
+  }
+}
+@media (max-width: 768px) {
+  .dessert {
+    margin-left: 60px;
+  }
+  .d-box {
+    margin-left: -20px;
+  }
+}
+@media (max-width: 412px) {
+  .d-box {
+    margin-left: -135px;
+  }
+}
+
+/* DRINKS MENU */
+.d-order {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  gap: 1.5rem;
+  margin-top: 4rem;
+  margin-left: -80px;
+}
+.drinks-box {
+  position: relative;
+  height: auto;
+  width: 300px;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 10px;
+  background-color: white;
+  border-radius: 1.5rem;
+  cursor: pointer;
+}
+
+.drinks-box:hover {
+  box-shadow: 0 20px 50px rgb(8, 73, 30);
+}
+.buy-drinks button {
+  background-color: rgb(163, 241, 163);
+  border: none;
+  border-radius: 0.5rem;
+}
+.buy-drinks button:hover {
+  color: red;
+}
+
+.drink-img {
+  width: 100%;
+  height: 100%;
+}
+.drink-img img {
+  width: 100%;
+  height: 60%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.5rem;
+}
+.drinks-box h2 {
+  margin-top: -60%;
+}
+.drinks-box p {
+  padding: 0.8rem 10px 0.8rem 10px;
+  text-align: start;
+}
+.buy-drinks {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-left: 20px;
+  padding: 10px 10px 10px 10px;
+  cursor: pointer;
+}
+.drinks-box span {
+  font-style: italic;
+  margin-right: 10px;
+  color: red;
+}
+.buy-drinks i {
+  margin-left: 5px;
+}
+
+.buy-drinks i:hover {
+  color: red;
+}
+@media (max-width: 1440px) {
+  .drinks-box {
+    margin-left: 50px;
+  }
+}
+@media (max-width: 768px) {
+  .drinks-box {
+    margin-left: 190px;
+  }
+  .drinks .heading {
+    margin-left: 40px;
+  }
+}
+@media (max-width: 412px) {
+  .drinks {
+    margin-left: -30px;
+  }
+  .d-order {
+    margin-left: -170px;
+  }
+}
+
+/* COMBOS MENU */
+.combos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  gap: 1.5rem;
+  margin-top: 4rem;
+  margin-left: -80px;
+}
+
+.c-box {
+  position: relative;
+  height: auto;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem;
+  background-color: white;
+  box-shadow: 0 2px 10px;
+
+  cursor: pointer;
+}
+.c-box-img {
+  width: 100%;
+  height: 100%;
+}
+.c-box-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.5rem;
+}
+.c-box p {
+  padding: 0.8rem 10px 0.8rem 10px;
+}
+.c-box h2 {
+  margin-top: 1rem;
+}
+.c-box span {
+  margin-left: -10px;
+  color: red;
+}
+.c-box:hover {
+  box-shadow: 0 20px 50px rgb(8, 73, 30);
+}
+.buy-drinks {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.buy-combos {
+  cursor: pointer;
+}
+
+.buy-drinks i {
+  color: black;
+  margin-bottom: 0px;
+}
+.buy-combos {
+  padding: 10px 10px 10px 10px;
+}
+
+/* DESKTOP QUERIES*/
+@media (max-width: 2560px) {
+  .c-box {
+    margin-left: 100px;
+  }
+}
+
+@media (max-width: 1920px) {
+  .c-box {
+    margin-left: 40px;
+  }
+}
+@media (max-width: 768px) {
+  .c-box {
+    margin-left: 160px;
+  }
+  .best {
+    margin-left: 40px;
+  }
+}
+@media (max-width: 412px) {
+  .best {
+    margin-left: -5px;
+  }
+  .combos {
+    margin-left: -160px;
+  }
+}
+
+/* OWNER ITO YUNG SA ANO PIC NATIN HAHAHA*/
+.own {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, auto));
+  gap: 1.5rem;
+}
+.own-box {
+  position: relative;
+  height: auto;
+  width: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-left: 260px;
+  margin-top: 4rem;
+  box-shadow: 0 10px 10px rgb(83, 81, 81);
+}
+
+.own-img {
+  width: 100%;
+  height: 100%;
+}
+.own-img img {
+  width: 100%;
+  height: 80%;
+  object-fit: cover;
+  object-position: center;
+}
+.own h2 {
+  margin-top: -4rem;
+}
+.own p {
+  padding: 20px 20px 20px 20px;
+}
+.own a {
+  margin-bottom: 20px;
+}
+/* DESKSTOP */
+@media (max-width: 1920px) {
+  .own-box {
+    margin-left: 100px;
+  }
+  .owner .heading {
+    margin-left: -90px;
+  }
+  @media (max-width: 1440px) {
+    .own-box {
+      margin-left: 12%;
+    }
+  }
+  @media (max-width: 1440px) {
+    .owner .heading {
+      margin-left: -23px;
+    }
+  }
+}
+@media (max-width: 768px) {
+  .own-box {
+    margin-left: 90px;
+  }
+  .owner .heading {
+    margin-left: 20px;
+  }
+  .owner {
+    margin-left: 30px;
+  }
+}
+@media (max-width: 412px) {
+  .own-box {
+    margin-left: -20px;
+  }
+}
+
+/* ITO NAMAN YUNG SUNOD YUNG  TRY TO VISIT  SAKA YUNG MGA SOCIAL CONTACT*/
+.c-info {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin-left: -20px;
+}
+.c-info a {
+  margin-top: 5px;
+  color: black;
+  background-color: #90c46a;
+  padding: 10px 10px 10px 10px;
+  border-radius: 3rem;
+  font-weight: bold;
+}
+.c-info i {
+  position: absolute;
+  justify-content: flex-start;
+  font-size: 2rem;
+  color: green;
+  height: 40px;
+  margin-top: 5px;
+  margin-left: -30px;
+}
+
+.info-text span {
+  color: green;
+  font-style: italic;
+}
+.info-text h2 {
+  font-weight: 600;
+}
+
+.c-info a:hover {
+  color: red;
+}
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, auto));
+  gap: 15%;
+  margin-left: 10%;
+  margin-top: -20px;
+}
+.s-link {
+  display: flex;
+  margin-left: -20px;
+}
+.s-link i {
+  color: green;
+}
+.s-link a {
+  margin-right: 2rem;
+  padding-top: 20px;
+  font-size: 20px;
+}
+.q-link {
+  padding-top: 1rem;
+}
+.q-link li {
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.q-link a {
+  color: green;
+}
+.i-address {
+  display: flex;
+  flex-direction: column;
+  margin-left: 20px;
+}
+.i-address i {
+  padding-top: 20px;
+  color: green;
+}
+.i-address span {
+  padding-left: 10px;
+}
+.own-box a {
+  color: black;
+  background-color: lightgreen;
+  padding: 10px 10px 10px 10px;
+  border-radius: 0.5rem;
+}
+.own-box a:hover {
+  color: red;
+  background-color: black;
+}
+.info span:hover {
+  color: black;
+}
+.info i:hover {
+  color: black;
+}
+.info a:hover {
+  color: black;
+}
+@media (max-width: 1440px) {
+  .info {
+    display: grid;
+    gap: 4rem;
+  }
+}
+@media (max-width: 768px) {
+  .c-info {
+    margin-left: 50px;
+  }
+  .info-text {
+    margin-right: 200px;
+  }
+  .info {
+    display: flex;
+    align-items: center;
+    margin-left: 15px;
+  }
+  .social-box h2 {
+    font-size: 20px;
+  }
+  .root {
+    margin-top: -125px;
+  }
+  .q-link a {
+    font-size: 15px;
+    font-weight: 900;
+  }
+  .i-address h2 {
+    font-size: 20px;
+  }
+  .i-address i {
+    font-size: 15px;
+  }
+}
+@media (max-width: 412px) {
+  .c-info {
+    margin-left: 20px;
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+  }
+  .social-box {
+    margin-left: 60px;
+  }
+  .social-box h2 {
+    margin-left: -30px;
+  }
+  .s-link i {
+    margin-left: -20px;
+  }
+  .q-link {
+    text-align: center;
+    margin-left: -60px;
+  }
+  .i-address h2 {
+    margin-left: 40px;
+  }
+  .i-address i {
+    margin-left: 30px;
+  }
+}
+
+/* ITO NAMAN YUNG PIC NA MAG KASAMA US */
+.story {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10rem;
+}
+.story-img {
+  width: 100%;
+  height: 100%;
+}
+.story-img img {
+  width: 100%;
+  height: 100%;
+  box-shadow: 0 10px 10px rgb(83, 81, 81);
+}
+.story span {
+  color: green;
+  font-weight: 500;
+}
+
+.story h2 {
+  font-weight: 700;
+}
+.story p {
+  font-size: small;
+  padding: 10px 10px 10px 10px;
+  text-align: start;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+.story-text {
+  text-align: center;
+}
+.story a {
+  color: black;
+  background-color: #90c46a;
+  padding: 10px 10px 10px 10px;
+  border-radius: 0.5rem;
+}
+.story a:hover {
+  color: red;
+  background-color: black;
+}
+@media (max-width: 1440px) {
+  .story-img {
+    width: 150%;
+  }
+  .story-text h2 {
+    font-size: 20px;
+  }
+  .story {
+    margin-bottom: 2rem;
+  }
+}
+@media (max-width: 768px) {
+  .story p {
+    text-align: center;
+    font-size: 10px;
+    width: 300px;
+  }
+  .story-img {
+    height: 500px;
+    width: 300px;
+    margin-left: -80px;
+  }
+  .story-text {
+    margin-left: -80px;
+  }
+}
+@media (max-width: 412px) {
+  .story-text h2 {
+    font-size: 15px;
+  }
+  .story {
+    display: flex;
+    flex-direction: row;
+    margin-left: 70px;
+  }
+  .story-text a {
+    font-size: 10px;
+  }
+}
+/* HANGGANG DITO */
+
+/* ITO YUNG STAR RATES */
+.rate {
+  color: yellow;
+  padding: 5px 5px 5px 5px;
+}
